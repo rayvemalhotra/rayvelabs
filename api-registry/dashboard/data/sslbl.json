@@ -1,5 +1,5 @@
 {
-  "total_listings": 11391,
+  "total_listings": 11392,
   "by_reason": [
     {
       "reason": "AsyncRAT C&C",
@@ -7,7 +7,7 @@
     },
     {
       "reason": "Vidar C&C",
-      "count": 967
+      "count": 968
     },
     {
       "reason": "Dridex C&C",
@@ -23,6 +23,11 @@
     }
   ],
   "recent": [
+    {
+      "listing_date": "2026-11-28 07:28:04",
+      "sha1": "611441266f8dfe1b47f0f7e6aa504617e1f4d981",
+      "listing_reason": "Vidar C&C"
+    },
     {
       "listing_date": "2026-11-27 07:07:22",
       "sha1": "ca762af05d70b15789214db60a0f775de37c7b29",
@@ -67,11 +72,6 @@
       "listing_date": "2026-11-25 12:53:37",
       "sha1": "9112f43d7b63c2165e9d4f5e0a4b0fbeb2655e23",
       "listing_reason": "PureLogsStealer C&C"
-    },
-    {
-      "listing_date": "2026-11-25 12:52:51",
-      "sha1": "7b9d238f14baeab95bdaf3180491bfe280ce44f3",
-      "listing_reason": "OffLoader C&C"
     }
   ]
 }

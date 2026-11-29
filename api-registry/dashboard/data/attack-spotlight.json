@@ -1,15 +1,19 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1647",
-    "name": "Plist File Modification",
-    "description": "Adversaries may modify property list files (plist files) to enable other malicious activity, while also potentially evading and bypassing system defenses. macOS applications use plist files, such as the <code>info.plist</code> file, to store properties and configuration settings that inform the operating system how to handle the application at runtime. Plist files are structured metadata in key-value pairs formatted in XML based on Apple's Core Foundation DTD. Plist files can be saved in text or binary format.(Citation: fileinfo plist file description) ",
+    "id": "T1074",
+    "name": "Data Staged",
+    "description": "Adversaries may stage collected data in a central location or directory prior to Exfiltration. Data may be kept in separate files or combined into one file through techniques such as [Archive Collected Data](https://attack.mitre.org/techniques/T1560). Interactive command shells may be used, and common functionality within [cmd](https://attack.mitre.org/software/S0106) and bash may be used to copy data into a staging location.(Citation: PWC Cloud Hopper April 2017)",
     "tactics": [
-      "defense-impairment"
+      "collection"
     ],
     "platforms": [
-      "macOS"
+      "ESXi",
+      "IaaS",
+      "Linux",
+      "macOS",
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1647"
+    "url": "https://attack.mitre.org/techniques/T1074"
   }
 }
