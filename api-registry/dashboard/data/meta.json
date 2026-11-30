@@ -1,56 +1,56 @@
 {
-  "started_at": "2026-11-29T06:11:14Z",
-  "finished_at": "2026-11-29T06:11:17Z",
+  "started_at": "2026-11-30T06:16:31Z",
+  "finished_at": "2026-11-30T06:16:36Z",
   "feeds": {
     "kev": {
       "ok": true,
-      "elapsed_ms": 327
+      "elapsed_ms": 422
     },
     "epss-top": {
       "ok": true,
-      "elapsed_ms": 958
+      "elapsed_ms": 1396
     },
     "attack-spotlight": {
       "ok": true,
-      "elapsed_ms": 455
+      "elapsed_ms": 426
     },
     "urlhaus": {
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone",
-      "elapsed_ms": 53
+      "elapsed_ms": 129
     },
     "threatfox": {
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone",
-      "elapsed_ms": 52
+      "elapsed_ms": 203
     },
     "feodo": {
       "ok": true,
-      "elapsed_ms": 97
+      "elapsed_ms": 106
     },
     "tor": {
       "ok": true,
-      "elapsed_ms": 581
+      "elapsed_ms": 472
     },
     "dshield": {
       "ok": true,
-      "elapsed_ms": 334
+      "elapsed_ms": 262
     },
     "dataplane-ssh": {
       "ok": true,
-      "elapsed_ms": 586
+      "elapsed_ms": 473
     },
     "spamhaus-drop": {
       "ok": true,
-      "elapsed_ms": 48
+      "elapsed_ms": 85
     },
     "hibp": {
       "ok": true,
-      "elapsed_ms": 157
+      "elapsed_ms": 195
     },
     "sslbl": {
       "ok": true,
-      "elapsed_ms": 126
+      "elapsed_ms": 290
     }
   },
   "feed_count": 12,

@@ -1,7 +1,23 @@
 {
-  "total_breaches": 1055,
-  "total_records_exposed": 17863315853,
+  "total_breaches": 1056,
+  "total_records_exposed": 17863453388,
   "recent": [
+    {
+      "name": "Decathlon",
+      "title": "Decathlon",
+      "domain": "decathlon.fr",
+      "breach_date": "2026-11-22",
+      "added_date": "2026-11-29T23:50:14Z",
+      "pwn_count": 137535,
+      "data_classes": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Purchases"
+      ],
+      "verified": true
+    },
     {
       "name": "Careers360",
       "title": "Careers360",
@@ -113,24 +129,6 @@
       "pwn_count": 355051,
       "data_classes": [
         "Email addresses"
-      ],
-      "verified": true
-    },
-    {
-      "name": "Neogen",
-      "title": "Neogen",
-      "domain": "neogen.com",
-      "breach_date": "2026-08-29",
-      "added_date": "2026-10-09T07:06:25Z",
-      "pwn_count": 435963,
-      "data_classes": [
-        "Email addresses",
-        "Employers",
-        "Job titles",
-        "Names",
-        "Phone numbers",
-        "Physical addresses",
-        "Salutations"
       ],
       "verified": true
     }

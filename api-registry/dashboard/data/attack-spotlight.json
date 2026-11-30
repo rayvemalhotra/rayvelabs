@@ -1,19 +1,18 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1074",
-    "name": "Data Staged",
-    "description": "Adversaries may stage collected data in a central location or directory prior to Exfiltration. Data may be kept in separate files or combined into one file through techniques such as [Archive Collected Data](https://attack.mitre.org/techniques/T1560). Interactive command shells may be used, and common functionality within [cmd](https://attack.mitre.org/software/S0106) and bash may be used to copy data into a staging location.(Citation: PWC Cloud Hopper April 2017)",
+    "id": "T1649",
+    "name": "Steal or Forge Authentication Certificates",
+    "description": "Adversaries may steal or forge certificates used for authentication to access remote systems or resources. Digital certificates are often used to sign and encrypt messages and/or files. Certificates are also used as authentication material. For example, Entra ID device certificates and Active Directory Certificate Services (AD CS) certificates bind to an identity and can be used as credentials for domain accounts.(Citation: O365 Blog Azure AD Device IDs)(Citation: Microsoft AD CS Overview)",
     "tactics": [
-      "collection"
+      "credential-access"
     ],
     "platforms": [
-      "ESXi",
-      "IaaS",
+      "Windows",
       "Linux",
       "macOS",
-      "Windows"
+      "Identity Provider"
     ],
-    "url": "https://attack.mitre.org/techniques/T1074"
+    "url": "https://attack.mitre.org/techniques/T1649"
   }
 }

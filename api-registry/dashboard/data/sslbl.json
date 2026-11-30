@@ -1,5 +1,5 @@
 {
-  "total_listings": 11392,
+  "total_listings": 11399,
   "by_reason": [
     {
       "reason": "AsyncRAT C&C",
@@ -7,7 +7,7 @@
     },
     {
       "reason": "Vidar C&C",
-      "count": 968
+      "count": 973
     },
     {
       "reason": "Dridex C&C",
@@ -24,6 +24,41 @@
   ],
   "recent": [
     {
+      "listing_date": "2026-11-29 19:22:14",
+      "sha1": "022cb66ceb0defb1ec512772a91c0edf13dbc86e",
+      "listing_reason": "Vidar C&C"
+    },
+    {
+      "listing_date": "2026-11-29 19:19:09",
+      "sha1": "9e864ca319012abb77cf84fb2cb184311751d1fa",
+      "listing_reason": "Vidar C&C"
+    },
+    {
+      "listing_date": "2026-11-29 19:18:31",
+      "sha1": "080010c727ab794204a109fee8271e2c28603d07",
+      "listing_reason": "Vidar C&C"
+    },
+    {
+      "listing_date": "2026-11-29 07:49:23",
+      "sha1": "4a8b95cc5144c38487a37d4b2ffda383f827319c",
+      "listing_reason": "FunStealer C&C"
+    },
+    {
+      "listing_date": "2026-11-29 07:49:23",
+      "sha1": "7f90abd1eda829989c3ac509306166079bbdb275",
+      "listing_reason": "FunStealer C&C"
+    },
+    {
+      "listing_date": "2026-11-29 07:44:10",
+      "sha1": "f221acb084cec20c94119bf8b7b972bad941e810",
+      "listing_reason": "Vidar C&C"
+    },
+    {
+      "listing_date": "2026-11-29 07:43:52",
+      "sha1": "ed6e4229fd18fcea7efde8465e6fd531b717d992",
+      "listing_reason": "Vidar C&C"
+    },
+    {
       "listing_date": "2026-11-28 07:28:04",
       "sha1": "611441266f8dfe1b47f0f7e6aa504617e1f4d981",
       "listing_reason": "Vidar C&C"
@@ -37,41 +72,6 @@
       "listing_date": "2026-11-26 06:43:06",
       "sha1": "e3f4ba4c9edce49b6cd05a517115f1c555f35d81",
       "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-26 06:29:19",
-      "sha1": "fc106a1b721f1e8f48d8992745a69506ffbfb0f7",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-25 18:28:00",
-      "sha1": "9ca8233118bf720ea5c2e141f0dde31c4cc9c818",
-      "listing_reason": "PureLogsStealer C&C"
-    },
-    {
-      "listing_date": "2026-11-25 17:34:17",
-      "sha1": "3ec4de7981b35b599489e6131411bfab779a3993",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-25 17:08:30",
-      "sha1": "5531f1af029fc7cccf27c690b6e38a11689308e6",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-25 14:10:31",
-      "sha1": "07afce465ef29e5bd8b2bf1c86e81cfe37424878",
-      "listing_reason": "PureLogsStealer C&C"
-    },
-    {
-      "listing_date": "2026-11-25 12:54:15",
-      "sha1": "040ebeff29b5e3f41e6013e783035be7666fcc53",
-      "listing_reason": "WeedStealer C&C"
-    },
-    {
-      "listing_date": "2026-11-25 12:53:37",
-      "sha1": "9112f43d7b63c2165e9d4f5e0a4b0fbeb2655e23",
-      "listing_reason": "PureLogsStealer C&C"
     }
   ]
 }
