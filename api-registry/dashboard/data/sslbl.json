@@ -1,5 +1,5 @@
 {
-  "total_listings": 11399,
+  "total_listings": 11400,
   "by_reason": [
     {
       "reason": "AsyncRAT C&C",
@@ -23,6 +23,11 @@
     }
   ],
   "recent": [
+    {
+      "listing_date": "2026-11-30 06:41:22",
+      "sha1": "3ddd99102c1aa0081caf976ce2aa4bbfdab22ae8",
+      "listing_reason": "XoriumStealer C&C"
+    },
     {
       "listing_date": "2026-11-29 19:22:14",
       "sha1": "022cb66ceb0defb1ec512772a91c0edf13dbc86e",
@@ -67,11 +72,6 @@
       "listing_date": "2026-11-27 07:07:22",
       "sha1": "ca762af05d70b15789214db60a0f775de37c7b29",
       "listing_reason": "Malware C&C"
-    },
-    {
-      "listing_date": "2026-11-26 06:43:06",
-      "sha1": "e3f4ba4c9edce49b6cd05a517115f1c555f35d81",
-      "listing_reason": "Vidar C&C"
     }
   ]
 }

@@ -1,18 +1,20 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1649",
-    "name": "Steal or Forge Authentication Certificates",
-    "description": "Adversaries may steal or forge certificates used for authentication to access remote systems or resources. Digital certificates are often used to sign and encrypt messages and/or files. Certificates are also used as authentication material. For example, Entra ID device certificates and Active Directory Certificate Services (AD CS) certificates bind to an identity and can be used as credentials for domain accounts.(Citation: O365 Blog Azure AD Device IDs)(Citation: Microsoft AD CS Overview)",
+    "id": "T1049",
+    "name": "System Network Connections Discovery",
+    "description": "Adversaries may attempt to get a listing of network connections to or from the compromised system they are currently accessing or from remote systems by querying for information over the network. ",
     "tactics": [
-      "credential-access"
+      "discovery"
     ],
     "platforms": [
-      "Windows",
+      "ESXi",
+      "IaaS",
       "Linux",
       "macOS",
-      "Identity Provider"
+      "Network Devices",
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1649"
+    "url": "https://attack.mitre.org/techniques/T1049"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "total_cves_scored": 414215,
-  "model_metadata": "model_version:v2026.06.15,score_date:2026-11-29T12:00:22Z",
+  "total_cves_scored": 414463,
+  "model_metadata": "model_version:v2026.06.15,score_date:2026-11-30T12:00:22Z",
   "top": [
     {
       "cve": "CVE-2012-1823",

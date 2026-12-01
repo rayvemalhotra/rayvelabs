@@ -1,109 +1,109 @@
 {
   "top": [
     {
-      "ip": "146.88.240.180",
-      "attacks": 155,
+      "ip": "146.88.240.181",
+      "attacks": 160,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "146.88.240.147",
-      "attacks": 154,
+      "ip": "187.52.45.240",
+      "attacks": 133,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "130.12.182.79",
-      "attacks": 121,
+      "ip": "79.124.49.78",
+      "attacks": 90,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "38.240.48.15",
-      "attacks": 96,
+      "ip": "146.88.240.111",
+      "attacks": 87,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "146.88.240.110",
-      "attacks": 89,
+      "ip": "37.221.79.38",
+      "attacks": 75,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "107.175.89.138",
-      "attacks": 57,
+      "ip": "34.118.60.187",
+      "attacks": 48,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "151.241.30.215",
-      "attacks": 38,
+      "ip": "176.65.132.175",
+      "attacks": 48,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "34.151.142.87",
-      "attacks": 37,
+      "ip": "129.154.197.161",
+      "attacks": 39,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "34.81.198.70",
+      "ip": "136.115.213.74",
+      "attacks": 32,
+      "targets": 0,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "ip": "104.200.30.190",
+      "attacks": 31,
+      "targets": 0,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "ip": "165.154.212.165",
+      "attacks": 28,
+      "targets": 0,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "ip": "207.180.202.164",
       "attacks": 26,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "34.20.181.158",
+      "ip": "104.198.235.204",
+      "attacks": 26,
+      "targets": 0,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "ip": "172.233.134.52",
       "attacks": 22,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
-      "ip": "216.155.128.61",
-      "attacks": 22,
-      "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "ip": "152.42.140.201",
+      "ip": "198.199.79.202",
       "attacks": 21,
       "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "ip": "68.183.62.45",
-      "attacks": 18,
-      "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "ip": "167.71.170.76",
-      "attacks": 17,
-      "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "ip": "102.129.138.52",
-      "attacks": 16,
-      "targets": 0,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     }
   ]
 }
