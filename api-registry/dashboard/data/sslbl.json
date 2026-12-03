@@ -1,5 +1,5 @@
 {
-  "total_listings": 11400,
+  "total_listings": 11413,
   "by_reason": [
     {
       "reason": "AsyncRAT C&C",
@@ -7,7 +7,7 @@
     },
     {
       "reason": "Vidar C&C",
-      "count": 973
+      "count": 976
     },
     {
       "reason": "Dridex C&C",
@@ -19,59 +19,59 @@
     },
     {
       "reason": "OffLoader C&C",
-      "count": 585
+      "count": 589
     }
   ],
   "recent": [
     {
-      "listing_date": "2026-11-30 06:41:22",
-      "sha1": "3ddd99102c1aa0081caf976ce2aa4bbfdab22ae8",
-      "listing_reason": "XoriumStealer C&C"
+      "listing_date": "2026-12-02 10:33:06",
+      "sha1": "50651a66977ae38a8f2c99440d2d80d11f691eb4",
+      "listing_reason": "PureRAT C&C"
     },
     {
-      "listing_date": "2026-11-29 19:22:14",
-      "sha1": "022cb66ceb0defb1ec512772a91c0edf13dbc86e",
+      "listing_date": "2026-12-02 10:11:08",
+      "sha1": "91ad53a1fa3f5f3674d227a2382ed24520a45d77",
+      "listing_reason": "OffLoader C&C"
+    },
+    {
+      "listing_date": "2026-12-02 10:09:18",
+      "sha1": "b69639ec4943d897868ffb54de86160c1fa377b7",
+      "listing_reason": "OffLoader C&C"
+    },
+    {
+      "listing_date": "2026-12-02 10:09:01",
+      "sha1": "dc03397fd94a8b619a3297c24d09e36a61c9a266",
+      "listing_reason": "OffLoader C&C"
+    },
+    {
+      "listing_date": "2026-12-02 09:53:36",
+      "sha1": "6a4421d713c58ee439166ae243844b7ab5c62009",
       "listing_reason": "Vidar C&C"
     },
     {
-      "listing_date": "2026-11-29 19:19:09",
-      "sha1": "9e864ca319012abb77cf84fb2cb184311751d1fa",
-      "listing_reason": "Vidar C&C"
+      "listing_date": "2026-12-02 09:51:55",
+      "sha1": "0ca3ce2e131ac00c51fa2c6baa1ec7d39f261fca",
+      "listing_reason": "ACRStealer C&C"
     },
     {
-      "listing_date": "2026-11-29 19:18:31",
-      "sha1": "080010c727ab794204a109fee8271e2c28603d07",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-29 07:49:23",
-      "sha1": "4a8b95cc5144c38487a37d4b2ffda383f827319c",
-      "listing_reason": "FunStealer C&C"
-    },
-    {
-      "listing_date": "2026-11-29 07:49:23",
-      "sha1": "7f90abd1eda829989c3ac509306166079bbdb275",
-      "listing_reason": "FunStealer C&C"
-    },
-    {
-      "listing_date": "2026-11-29 07:44:10",
-      "sha1": "f221acb084cec20c94119bf8b7b972bad941e810",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-29 07:43:52",
-      "sha1": "ed6e4229fd18fcea7efde8465e6fd531b717d992",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-28 07:28:04",
-      "sha1": "611441266f8dfe1b47f0f7e6aa504617e1f4d981",
-      "listing_reason": "Vidar C&C"
-    },
-    {
-      "listing_date": "2026-11-27 07:07:22",
-      "sha1": "ca762af05d70b15789214db60a0f775de37c7b29",
+      "listing_date": "2026-12-01 18:10:48",
+      "sha1": "369bad3530d39a8d4d29c247b283c715c74f9880",
       "listing_reason": "Malware C&C"
+    },
+    {
+      "listing_date": "2026-12-01 17:35:16",
+      "sha1": "7d920fe9a838b8a685fce3387e07c06e9b7a984f",
+      "listing_reason": "OffLoader C&C"
+    },
+    {
+      "listing_date": "2026-12-01 17:34:40",
+      "sha1": "2776fd3d3761874ff8c940ba30cd7b8edf5c21ec",
+      "listing_reason": "Vidar C&C"
+    },
+    {
+      "listing_date": "2026-12-01 17:34:08",
+      "sha1": "afb39225c7c0666a2b1664b5932fc51928be94a1",
+      "listing_reason": "PureRAT C&C"
     }
   ]
 }

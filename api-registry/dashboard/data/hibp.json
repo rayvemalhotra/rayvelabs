@@ -1,7 +1,23 @@
 {
-  "total_breaches": 1056,
-  "total_records_exposed": 17863453388,
+  "total_breaches": 1058,
+  "total_records_exposed": 17864741574,
   "recent": [
+    {
+      "name": "BreachForums2026",
+      "title": "BreachForums (2026)",
+      "domain": "bf.st",
+      "breach_date": "2026-12-01",
+      "added_date": "2026-12-02T06:50:23Z",
+      "pwn_count": 711462,
+      "data_classes": [
+        "Email addresses",
+        "Forum posts",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "verified": true
+    },
     {
       "name": "Decathlon",
       "title": "Decathlon",
@@ -45,6 +61,19 @@
       "data_classes": [
         "Email addresses",
         "Passwords"
+      ],
+      "verified": true
+    },
+    {
+      "name": "ARTE",
+      "title": "ARTE",
+      "domain": "arte.tv",
+      "breach_date": "2026-11-11",
+      "added_date": "2026-12-02T05:03:09Z",
+      "pwn_count": 576724,
+      "data_classes": [
+        "Email addresses",
+        "Names"
       ],
       "verified": true
     },
@@ -98,37 +127,6 @@
       "data_classes": [
         "Email addresses",
         "Email messages"
-      ],
-      "verified": true
-    },
-    {
-      "name": "Medela",
-      "title": "Medela",
-      "domain": "medela.com",
-      "breach_date": "2026-09-07",
-      "added_date": "2026-09-30T11:48:28Z",
-      "pwn_count": 423947,
-      "data_classes": [
-        "Email addresses",
-        "Employers",
-        "Job titles",
-        "Names",
-        "Phone numbers",
-        "Physical addresses",
-        "Salutations",
-        "Support tickets"
-      ],
-      "verified": true
-    },
-    {
-      "name": "Bromcom",
-      "title": "Bromcom",
-      "domain": "bromcom.com",
-      "breach_date": "2026-09-06",
-      "added_date": "2026-11-23T06:36:04Z",
-      "pwn_count": 355051,
-      "data_classes": [
-        "Email addresses"
       ],
       "verified": true
     }
