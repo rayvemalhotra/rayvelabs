@@ -1,19 +1,15 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1542",
-    "name": "Pre-OS Boot",
-    "description": "Adversaries may abuse Pre-OS Boot mechanisms as a way to establish persistence on a system. During the booting process of a computer, firmware and various startup services are loaded before the operating system. These programs control flow of execution before the operating system takes control.(Citation: Wikipedia Booting)",
+    "id": "T1612",
+    "name": "Build Image on Host",
+    "description": "Adversaries may build a container image directly on a host to bypass defenses that monitor for the retrieval of malicious images from a public registry. A remote <code>build</code> request may be sent to the Docker API that includes a Dockerfile that pulls a vanilla base image, such as alpine, from a public or local registry and then builds a custom image upon it.(Citation: Docker Build Image)",
     "tactics": [
-      "stealth",
-      "persistence"
+      "stealth"
     ],
     "platforms": [
-      "Linux",
-      "macOS",
-      "Network Devices",
-      "Windows"
+      "Containers"
     ],
-    "url": "https://attack.mitre.org/techniques/T1542"
+    "url": "https://attack.mitre.org/techniques/T1612"
   }
 }

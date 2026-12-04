@@ -1,6 +1,6 @@
 {
-  "total_breaches": 1058,
-  "total_records_exposed": 17864741574,
+  "total_breaches": 1059,
+  "total_records_exposed": 17866425250,
   "recent": [
     {
       "name": "BreachForums2026",
@@ -15,6 +15,26 @@
         "Passwords",
         "Private messages",
         "Usernames"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LifeStance",
+      "title": "LifeStance",
+      "domain": "lifestance.com",
+      "breach_date": "2026-12-01",
+      "added_date": "2026-12-02T20:04:17Z",
+      "pwn_count": 1683676,
+      "data_classes": [
+        "Appointments",
+        "Customer feedback",
+        "Email addresses",
+        "Health insurance information",
+        "Names",
+        "Personal health data",
+        "Phone numbers",
+        "Support tickets",
+        "Survey results"
       ],
       "verified": true
     },
@@ -114,19 +134,6 @@
         "Geographic locations",
         "Names",
         "Usernames"
-      ],
-      "verified": true
-    },
-    {
-      "name": "AfD",
-      "title": "AfD",
-      "domain": "afd.de",
-      "breach_date": "2026-09-09",
-      "added_date": "2026-10-27T07:01:06Z",
-      "pwn_count": 345439,
-      "data_classes": [
-        "Email addresses",
-        "Email messages"
       ],
       "verified": true
     }

@@ -1,11 +1,11 @@
 {
-  "total_cves_scored": 416792,
-  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-02T12:00:21Z",
+  "total_cves_scored": 418760,
+  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-04T12:00:22Z",
   "top": [
     {
       "cve": "CVE-2012-1823",
       "epss": 0.99999,
-      "percentile": 0.99991
+      "percentile": 0.9999
     },
     {
       "cve": "CVE-2014-0160",
@@ -20,7 +20,7 @@
     {
       "cve": "CVE-2014-6271",
       "epss": 0.99999,
-      "percentile": 0.99993
+      "percentile": 0.99992
     },
     {
       "cve": "CVE-2015-1635",
