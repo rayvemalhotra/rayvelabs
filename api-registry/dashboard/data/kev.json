@@ -1,8 +1,35 @@
 {
-  "total": 1811,
-  "catalog_version": "2026.12.03",
-  "date_released": "2026-12-03T17:50:29.3601Z",
+  "total": 1814,
+  "catalog_version": "2026.12.04",
+  "date_released": "2026-12-04T18:49:17.5459Z",
   "recent": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -82,33 +109,6 @@
       "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
       "date_added": "2026-11-25",
       "due_date": "2026-12-09",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2023-25914",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2023-25915",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-133324",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
       "ransomware": false
     }
   ]

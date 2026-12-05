@@ -1,5 +1,5 @@
 {
-  "total": 24396,
+  "total": 23992,
   "recent": [
     {
       "asn": "14",
@@ -26,14 +26,14 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.11",
-      "last_seen": "2026-12-02 18:39:41",
+      "last_seen": "2026-12-04 15:26:15",
       "category": "sshclient"
     },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.13",
-      "last_seen": "2026-12-02 16:47:41",
+      "last_seen": "2026-12-05 11:34:34",
       "category": "sshclient"
     },
     {
@@ -54,7 +54,7 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.2",
-      "last_seen": "2026-12-01 06:20:28",
+      "last_seen": "2026-12-05 11:36:53",
       "category": "sshclient"
     },
     {
@@ -75,7 +75,7 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.22",
-      "last_seen": "2026-12-04 06:05:34",
+      "last_seen": "2026-12-04 15:25:37",
       "category": "sshclient"
     },
     {

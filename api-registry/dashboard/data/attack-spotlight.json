@@ -1,15 +1,15 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1612",
-    "name": "Build Image on Host",
-    "description": "Adversaries may build a container image directly on a host to bypass defenses that monitor for the retrieval of malicious images from a public registry. A remote <code>build</code> request may be sent to the Docker API that includes a Dockerfile that pulls a vanilla base image, such as alpine, from a public or local registry and then builds a custom image upon it.(Citation: Docker Build Image)",
+    "id": "T1586",
+    "name": "Compromise Accounts",
+    "description": "Adversaries may compromise accounts with services that can be used during targeting. For operations incorporating social engineering, the utilization of an online persona may be important. Rather than creating and cultivating accounts (i.e. [Establish Accounts](https://attack.mitre.org/techniques/T1585)), adversaries may compromise existing accounts. Utilizing an existing persona may engender a level of trust in a potential victim if they have a relationship, or knowledge of, the compromised persona. ",
     "tactics": [
-      "stealth"
+      "resource-development"
     ],
     "platforms": [
-      "Containers"
+      "PRE"
     ],
-    "url": "https://attack.mitre.org/techniques/T1612"
+    "url": "https://attack.mitre.org/techniques/T1586"
   }
 }
