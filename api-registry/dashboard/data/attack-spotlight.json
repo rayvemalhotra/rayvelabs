@@ -1,15 +1,18 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1586",
-    "name": "Compromise Accounts",
-    "description": "Adversaries may compromise accounts with services that can be used during targeting. For operations incorporating social engineering, the utilization of an online persona may be important. Rather than creating and cultivating accounts (i.e. [Establish Accounts](https://attack.mitre.org/techniques/T1585)), adversaries may compromise existing accounts. Utilizing an existing persona may engender a level of trust in a potential victim if they have a relationship, or knowledge of, the compromised persona. ",
+    "id": "T1497",
+    "name": "Virtualization/Sandbox Evasion",
+    "description": "Adversaries may employ various means to detect and avoid virtualization and analysis environments. This may include changing behaviors based on the results of checks for the presence of artifacts indicative of a virtual machine environment (VME) or sandbox. If the adversary detects a VME, they may alter their malware to disengage from the victim or conceal the core functions of the implant. They may also search for VME artifacts before dropping secondary or additional payloads. Adversaries may use the information learned from [Virtualization/Sandbox Evasion](https://attack.mitre.org/techniques/T1497) during automated discovery to shape follow-on behaviors.(Citation: Deloitte Environment Awareness)",
     "tactics": [
-      "resource-development"
+      "stealth",
+      "discovery"
     ],
     "platforms": [
-      "PRE"
+      "Linux",
+      "macOS",
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1586"
+    "url": "https://attack.mitre.org/techniques/T1497"
   }
 }
