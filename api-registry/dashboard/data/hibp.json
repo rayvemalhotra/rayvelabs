@@ -1,6 +1,6 @@
 {
-  "total_breaches": 1059,
-  "total_records_exposed": 17866425250,
+  "total_breaches": 1060,
+  "total_records_exposed": 18140330358,
   "recent": [
     {
       "name": "BreachForums2026",
@@ -123,17 +123,17 @@
       "verified": true
     },
     {
-      "name": "DoubleCounter",
-      "title": "Double Counter",
-      "domain": "doublecounter.gg",
-      "breach_date": "2026-10-04",
-      "added_date": "2026-10-07T05:42:24Z",
-      "pwn_count": 274922,
+      "name": "DoorDash2026",
+      "title": "DoorDash (2026)",
+      "domain": "doordash.com",
+      "breach_date": "2026-10-22",
+      "added_date": "2026-12-07T06:46:10Z",
+      "pwn_count": 273905108,
       "data_classes": [
         "Email addresses",
-        "Geographic locations",
         "Names",
-        "Usernames"
+        "Phone numbers",
+        "Physical addresses"
       ],
       "verified": true
     }
