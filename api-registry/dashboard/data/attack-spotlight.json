@@ -1,15 +1,18 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1608",
-    "name": "Stage Capabilities",
-    "description": "Adversaries may upload, install, or otherwise set up capabilities that can be used during targeting. To support their operations, an adversary may need to take capabilities they developed ([Develop Capabilities](https://attack.mitre.org/techniques/T1587)) or obtained ([Obtain Capabilities](https://attack.mitre.org/techniques/T1588)) and stage them on infrastructure under their control. These capabilities may be staged on infrastructure that was previously purchased/rented by the adversary ([Acquire Infrastructure](https://attack.mitre.org/techniques/T1583)) or was otherwise compromised by them ([Compromise Infrastructure](https://attack.mitre.org/techniques/T1584)). Capabilities may also be staged on web services, such as GitHub or Pastebin, or on Platform-as-a-Service (PaaS) offerings tha",
+    "id": "T1104",
+    "name": "Multi-Stage Channels",
+    "description": "Adversaries may create multiple stages for command and control that are employed under different conditions or for certain functions. Use of multiple stages may obfuscate the command and control channel to make detection more difficult.",
     "tactics": [
-      "resource-development"
+      "command-and-control"
     ],
     "platforms": [
-      "PRE"
+      "Linux",
+      "macOS",
+      "Windows",
+      "ESXi"
     ],
-    "url": "https://attack.mitre.org/techniques/T1608"
+    "url": "https://attack.mitre.org/techniques/T1104"
   }
 }
