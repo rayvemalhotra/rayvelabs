@@ -1,13 +1,6 @@
 {
-  "total": 24154,
+  "total": 24127,
   "recent": [
-    {
-      "asn": "137",
-      "as_name": "ASGARR Consortium GARR",
-      "ip": "90.147.119.251",
-      "last_seen": "2026-12-03 06:52:26",
-      "category": "sshclient"
-    },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
@@ -33,7 +26,7 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.14",
-      "last_seen": "2026-12-03 09:01:05",
+      "last_seen": "2026-12-09 23:55:46",
       "category": "sshclient"
     },
     {
@@ -68,7 +61,7 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.22",
-      "last_seen": "2026-12-08 21:57:25",
+      "last_seen": "2026-12-10 03:58:02",
       "category": "sshclient"
     },
     {
@@ -88,22 +81,29 @@
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
+      "ip": "207.90.244.3",
+      "last_seen": "2026-12-10 13:40:35",
+      "category": "sshclient"
+    },
+    {
+      "asn": "174",
+      "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.5",
-      "last_seen": "2026-12-04 06:05:25",
+      "last_seen": "2026-12-10 13:40:32",
       "category": "sshclient"
     },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
-      "ip": "38.108.12.103",
-      "last_seen": "2026-12-03 17:19:27",
+      "ip": "38.134.148.125",
+      "last_seen": "2026-12-06 15:35:44",
       "category": "sshclient"
     },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
-      "ip": "38.108.12.124",
-      "last_seen": "2026-12-03 11:49:34",
+      "ip": "38.135.24.215",
+      "last_seen": "2026-12-10 20:59:41",
       "category": "sshclient"
     }
   ]

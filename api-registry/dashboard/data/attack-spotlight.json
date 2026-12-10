@@ -1,18 +1,19 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1104",
-    "name": "Multi-Stage Channels",
-    "description": "Adversaries may create multiple stages for command and control that are employed under different conditions or for certain functions. Use of multiple stages may obfuscate the command and control channel to make detection more difficult.",
+    "id": "T1657",
+    "name": "Financial Theft",
+    "description": "Adversaries may steal monetary resources from targets through extortion, social engineering, technical theft, or other methods aimed at their own financial gain at the expense of the availability of these resources for victims. Financial theft is the ultimate objective of several popular campaign types including extortion by ransomware,(Citation: FBI-ransomware) business email compromise (BEC) and fraud,(Citation: FBI-BEC) \"pig butchering,\"(Citation: wired-pig butchering) bank hacking,(Citation: DOJ-DPRK Heist) and exploiting cryptocurrency networks.(Citation: BBC-Ronin) ",
     "tactics": [
-      "command-and-control"
+      "impact"
     ],
     "platforms": [
       "Linux",
       "macOS",
-      "Windows",
-      "ESXi"
+      "Office Suite",
+      "SaaS",
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1104"
+    "url": "https://attack.mitre.org/techniques/T1657"
   }
 }

@@ -1,8 +1,62 @@
 {
-  "total": 1819,
-  "catalog_version": "2026.12.09",
-  "date_released": "2026-12-09T17:20:06.1523Z",
+  "total": 1825,
+  "catalog_version": "2026.12.10",
+  "date_released": "2026-12-10T20:48:33.5411Z",
   "recent": [
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-24",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-142748",
       "vendor": "Microsoft",
@@ -10,7 +64,7 @@
       "name": "Microsoft .NET Framework Code Injection Vulnerability",
       "date_added": "2026-12-09",
       "due_date": "2026-12-12",
-      "ransomware": false
+      "ransomware": true
     },
     {
       "cve": "CVE-2026-145717",
@@ -55,60 +109,6 @@
       "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "date_added": "2026-12-04",
       "due_date": "2026-12-07",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-87887",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "date_added": "2026-12-03",
-      "due_date": "2026-12-17",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-125160",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "name": "TYPO3 CMS Information Disclosure Vulnerability",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-14",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-03",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-120705",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "name": "OSGeo GeoServer XML Injection Vulnerability",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
       "ransomware": false
     }
   ]
