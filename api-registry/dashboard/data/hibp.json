@@ -1,7 +1,21 @@
 {
-  "total_breaches": 1060,
-  "total_records_exposed": 18140330358,
+  "total_breaches": 1061,
+  "total_records_exposed": 18140660786,
   "recent": [
+    {
+      "name": "BreachForumsBreachedSt",
+      "title": "BreachForums (breached.st)",
+      "domain": "breached.st",
+      "breach_date": "2026-12-03",
+      "added_date": "2026-12-10T22:12:44Z",
+      "pwn_count": 330428,
+      "data_classes": [
+        "Display names",
+        "Email addresses",
+        "Usernames"
+      ],
+      "verified": true
+    },
     {
       "name": "BreachForums2026",
       "title": "BreachForums (2026)",
@@ -119,21 +133,6 @@
         "Places of birth",
         "Social media profiles",
         "Usernames"
-      ],
-      "verified": true
-    },
-    {
-      "name": "DoorDash2026",
-      "title": "DoorDash (2026)",
-      "domain": "doordash.com",
-      "breach_date": "2026-10-22",
-      "added_date": "2026-12-07T06:46:10Z",
-      "pwn_count": 273905108,
-      "data_classes": [
-        "Email addresses",
-        "Names",
-        "Phone numbers",
-        "Physical addresses"
       ],
       "verified": true
     }

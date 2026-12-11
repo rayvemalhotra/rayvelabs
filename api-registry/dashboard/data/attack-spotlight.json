@@ -1,19 +1,18 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1657",
-    "name": "Financial Theft",
-    "description": "Adversaries may steal monetary resources from targets through extortion, social engineering, technical theft, or other methods aimed at their own financial gain at the expense of the availability of these resources for victims. Financial theft is the ultimate objective of several popular campaign types including extortion by ransomware,(Citation: FBI-ransomware) business email compromise (BEC) and fraud,(Citation: FBI-BEC) \"pig butchering,\"(Citation: wired-pig butchering) bank hacking,(Citation: DOJ-DPRK Heist) and exploiting cryptocurrency networks.(Citation: BBC-Ronin) ",
+    "id": "T1480",
+    "name": "Execution Guardrails",
+    "description": "Adversaries may use execution guardrails to constrain execution or actions based on adversary supplied and environment specific conditions that are expected to be present on the target. Guardrails ensure that a payload only executes against an intended target and reduces collateral damage from an adversary\u2019s campaign.(Citation: FireEye Kevin Mandia Guardrails) Values an adversary can provide about a target system or environment to use as guardrails may include specific network share names, attached physical devices, files, joined Active Directory (AD) domains, and local/external IP addresses.(Citation: FireEye Outlook Dec 2019)",
     "tactics": [
-      "impact"
+      "stealth"
     ],
     "platforms": [
+      "ESXi",
       "Linux",
       "macOS",
-      "Office Suite",
-      "SaaS",
       "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1657"
+    "url": "https://attack.mitre.org/techniques/T1480"
   }
 }

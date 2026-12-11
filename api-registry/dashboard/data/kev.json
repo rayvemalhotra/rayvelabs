@@ -1,8 +1,17 @@
 {
-  "total": 1825,
-  "catalog_version": "2026.12.10",
-  "date_released": "2026-12-10T20:48:33.5411Z",
+  "total": 1826,
+  "catalog_version": "2026.12.11",
+  "date_released": "2026-12-11T20:18:40.5654Z",
   "recent": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "date_added": "2026-12-11",
+      "due_date": "2026-12-14",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-136858",
       "vendor": "JetBrains",
@@ -100,15 +109,6 @@
       "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "date_added": "2026-12-07",
       "due_date": "2026-12-10",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-139934",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
       "ransomware": false
     }
   ]
