@@ -1,7 +1,25 @@
 {
-  "total_breaches": 1061,
-  "total_records_exposed": 18140660786,
+  "total_breaches": 1062,
+  "total_records_exposed": 18140930513,
   "recent": [
+    {
+      "name": "Fnatic",
+      "title": "Fnatic",
+      "domain": "fnatic.com",
+      "breach_date": "2026-12-11",
+      "added_date": "2026-12-12T15:59:56Z",
+      "pwn_count": 269727,
+      "data_classes": [
+        "Dates of birth",
+        "Email addresses",
+        "Geographic locations",
+        "Passwords",
+        "Purchases",
+        "Social media profiles",
+        "Usernames"
+      ],
+      "verified": true
+    },
     {
       "name": "BreachForumsBreachedSt",
       "title": "BreachForums (breached.st)",
@@ -108,31 +126,6 @@
       "data_classes": [
         "Email addresses",
         "Names"
-      ],
-      "verified": true
-    },
-    {
-      "name": "TooLost",
-      "title": "Too Lost",
-      "domain": "toolost.com",
-      "breach_date": "2026-11-02",
-      "added_date": "2026-11-20T19:17:16Z",
-      "pwn_count": 724323,
-      "data_classes": [
-        "Dates of birth",
-        "Driver's licenses",
-        "Email addresses",
-        "Government issued IDs",
-        "IP addresses",
-        "Names",
-        "Partial credit card data",
-        "Passport numbers",
-        "Passwords",
-        "Payment histories",
-        "Physical addresses",
-        "Places of birth",
-        "Social media profiles",
-        "Usernames"
       ],
       "verified": true
     }

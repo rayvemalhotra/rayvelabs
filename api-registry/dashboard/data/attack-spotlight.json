@@ -1,18 +1,15 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1480",
-    "name": "Execution Guardrails",
-    "description": "Adversaries may use execution guardrails to constrain execution or actions based on adversary supplied and environment specific conditions that are expected to be present on the target. Guardrails ensure that a payload only executes against an intended target and reduces collateral damage from an adversary\u2019s campaign.(Citation: FireEye Kevin Mandia Guardrails) Values an adversary can provide about a target system or environment to use as guardrails may include specific network share names, attached physical devices, files, joined Active Directory (AD) domains, and local/external IP addresses.(Citation: FireEye Outlook Dec 2019)",
+    "id": "T1619",
+    "name": "Cloud Storage Object Discovery",
+    "description": "Adversaries may enumerate objects in cloud storage infrastructure. Adversaries may use this information during automated discovery to shape follow-on behaviors, including requesting all or specific objects from cloud storage.  Similar to [File and Directory Discovery](https://attack.mitre.org/techniques/T1083) on a local host, after identifying available storage services (i.e. [Cloud Infrastructure Discovery](https://attack.mitre.org/techniques/T1580)) adversaries may access the contents/objects stored in cloud infrastructure.",
     "tactics": [
-      "stealth"
+      "discovery"
     ],
     "platforms": [
-      "ESXi",
-      "Linux",
-      "macOS",
-      "Windows"
+      "IaaS"
     ],
-    "url": "https://attack.mitre.org/techniques/T1480"
+    "url": "https://attack.mitre.org/techniques/T1619"
   }
 }

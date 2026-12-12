@@ -1,6 +1,6 @@
 {
-  "total_cves_scored": 425631,
-  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-11T12:00:20Z",
+  "total_cves_scored": 425994,
+  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-12T12:00:23Z",
   "top": [
     {
       "cve": "CVE-2014-0160",
@@ -40,7 +40,7 @@
     {
       "cve": "CVE-2019-0708",
       "epss": 0.99999,
-      "percentile": 0.99999
+      "percentile": 1.0
     },
     {
       "cve": "CVE-2019-19781",
