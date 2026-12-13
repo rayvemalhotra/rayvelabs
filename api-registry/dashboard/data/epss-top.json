@@ -1,6 +1,6 @@
 {
-  "total_cves_scored": 425994,
-  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-12T12:00:23Z",
+  "total_cves_scored": 426203,
+  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-13T12:00:20Z",
   "top": [
     {
       "cve": "CVE-2014-0160",
