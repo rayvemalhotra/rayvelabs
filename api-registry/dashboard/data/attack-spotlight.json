@@ -1,19 +1,19 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1204",
-    "name": "User Execution",
-    "description": "An adversary may rely upon specific actions by a user in order to gain execution. Users may be subjected to social engineering to get them to execute malicious code by, for example, opening a malicious document file or link. These user actions will typically be observed as follow-on behavior from forms of [Phishing](https://attack.mitre.org/techniques/T1566).",
+    "id": "T1057",
+    "name": "Process Discovery",
+    "description": "Adversaries may attempt to get information about running processes on a system. Information obtained could be used to gain an understanding of common software/applications running on systems within the network. Administrator or otherwise elevated access may provide better process details. Adversaries may use the information from [Process Discovery](https://attack.mitre.org/techniques/T1057) during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.",
     "tactics": [
-      "execution"
+      "discovery"
     ],
     "platforms": [
+      "ESXi",
       "Linux",
-      "Windows",
       "macOS",
-      "IaaS",
-      "Containers"
+      "Network Devices",
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1204"
+    "url": "https://attack.mitre.org/techniques/T1057"
   }
 }
