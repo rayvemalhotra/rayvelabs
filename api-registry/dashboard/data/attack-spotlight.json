@@ -1,19 +1,20 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1057",
-    "name": "Process Discovery",
-    "description": "Adversaries may attempt to get information about running processes on a system. Information obtained could be used to gain an understanding of common software/applications running on systems within the network. Administrator or otherwise elevated access may provide better process details. Adversaries may use the information from [Process Discovery](https://attack.mitre.org/techniques/T1057) during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.",
+    "id": "T1072",
+    "name": "Software Deployment Tools",
+    "description": "Adversaries may gain access to and use centralized software suites installed within an enterprise to execute commands and move laterally through the network. Configuration management and software deployment applications may be used in an enterprise network or cloud environment for routine administration purposes. These systems may also be integrated into CI/CD pipelines. Examples of such solutions include: SCCM, HBSS, Altiris, AWS Systems Manager, Microsoft Intune, Azure Arc, and GCP Deployment Manager.  ",
     "tactics": [
-      "discovery"
+      "execution",
+      "lateral-movement"
     ],
     "platforms": [
-      "ESXi",
       "Linux",
       "macOS",
       "Network Devices",
+      "SaaS",
       "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1057"
+    "url": "https://attack.mitre.org/techniques/T1072"
   }
 }
