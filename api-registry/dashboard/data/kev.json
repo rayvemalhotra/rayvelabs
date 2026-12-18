@@ -1,8 +1,35 @@
 {
-  "total": 1850,
-  "catalog_version": "2026.12.16",
-  "date_released": "2026-12-16T20:17:57.528Z",
+  "total": 1853,
+  "catalog_version": "2026.12.17",
+  "date_released": "2026-12-17T20:04:47.4534Z",
   "recent": [
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2022-32793",
       "vendor": "Apple",
@@ -82,33 +109,6 @@
       "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
       "date_added": "2026-12-16",
       "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2025-54249",
-      "vendor": "Adobe",
-      "product": "Experience Manager",
-      "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2025-4576",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2025-4123",
-      "vendor": "Grafana",
-      "product": "Grafana",
-      "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
       "ransomware": false
     }
   ]
