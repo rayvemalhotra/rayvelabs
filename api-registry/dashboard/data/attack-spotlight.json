@@ -1,18 +1,15 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1041",
-    "name": "Exfiltration Over C2 Channel",
-    "description": "Adversaries may steal data by exfiltrating it over an existing command and control channel. Stolen data is encoded into the normal communications channel using the same protocol as command and control communications.(Citation: C2 FRAMEWORKS)",
+    "id": "T1591",
+    "name": "Gather Victim Org Information",
+    "description": "Adversaries may gather information about the victim's organization that can be used during targeting. Information about an organization may include a variety of details, including the names of divisions/departments, specifics of business operations, as well as the roles and responsibilities of key employees.",
     "tactics": [
-      "exfiltration"
+      "reconnaissance"
     ],
     "platforms": [
-      "ESXi",
-      "Linux",
-      "macOS",
-      "Windows"
+      "PRE"
     ],
-    "url": "https://attack.mitre.org/techniques/T1041"
+    "url": "https://attack.mitre.org/techniques/T1591"
   }
 }

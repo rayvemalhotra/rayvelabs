@@ -1,8 +1,98 @@
 {
-  "total": 1853,
-  "catalog_version": "2026.12.17",
-  "date_released": "2026-12-17T20:04:47.4534Z",
+  "total": 1861,
+  "catalog_version": "2026.12.18",
+  "date_released": "2026-12-18T19:46:51.5617Z",
   "recent": [
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-151754",
       "vendor": "Barracuda Networks",
@@ -19,96 +109,6 @@
       "name": "Drupal Core Missing Authorization Vulnerability",
       "date_added": "2026-12-17",
       "due_date": "2026-12-20",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-133146",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2022-32793",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2022-26771",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2024-3157",
-      "vendor": "Google",
-      "product": "Chromium",
-      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-120017",
-      "vendor": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2025-29927",
-      "vendor": "Vercel",
-      "product": "Next.js",
-      "name": "Vercel Next.js Improper Authorization Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-86934",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-58072",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-58073",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-41225",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
       "ransomware": false
     }
   ]
