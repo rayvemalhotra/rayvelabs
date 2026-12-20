@@ -1,15 +1,21 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1591",
-    "name": "Gather Victim Org Information",
-    "description": "Adversaries may gather information about the victim's organization that can be used during targeting. Information about an organization may include a variety of details, including the names of divisions/departments, specifics of business operations, as well as the roles and responsibilities of key employees.",
+    "id": "T1606",
+    "name": "Forge Web Credentials",
+    "description": "Adversaries may forge credential materials that can be used to gain access to web applications or Internet services. Web applications and services (hosted in cloud SaaS environments or on-premise servers) often use session cookies, tokens, or other materials to authenticate and authorize user access.",
     "tactics": [
-      "reconnaissance"
+      "credential-access"
     ],
     "platforms": [
-      "PRE"
+      "SaaS",
+      "Windows",
+      "macOS",
+      "Linux",
+      "IaaS",
+      "Office Suite",
+      "Identity Provider"
     ],
-    "url": "https://attack.mitre.org/techniques/T1591"
+    "url": "https://attack.mitre.org/techniques/T1606"
   }
 }

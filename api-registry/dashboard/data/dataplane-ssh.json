@@ -1,6 +1,13 @@
 {
-  "total": 25178,
+  "total": 25598,
   "recent": [
+    {
+      "asn": "14",
+      "as_name": "COLUMBIA-GW - Columbia Univers",
+      "ip": "128.59.65.44",
+      "last_seen": "2026-12-19 19:43:12",
+      "category": "sshclient"
+    },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
@@ -18,13 +25,6 @@
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
-      "ip": "207.90.244.11",
-      "last_seen": "2026-12-13 02:33:26",
-      "category": "sshclient"
-    },
-    {
-      "asn": "174",
-      "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.13",
       "last_seen": "2026-12-17 15:32:34",
       "category": "sshclient"
@@ -33,14 +33,14 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.17",
-      "last_seen": "2026-12-15 21:59:16",
+      "last_seen": "2026-12-19 18:55:21",
       "category": "sshclient"
     },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.2",
-      "last_seen": "2026-12-17 18:33:46",
+      "last_seen": "2026-12-20 01:03:19",
       "category": "sshclient"
     },
     {
@@ -54,14 +54,14 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.21",
-      "last_seen": "2026-12-18 07:13:00",
+      "last_seen": "2026-12-19 20:14:01",
       "category": "sshclient"
     },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.22",
-      "last_seen": "2026-12-15 11:14:47",
+      "last_seen": "2026-12-19 20:13:38",
       "category": "sshclient"
     },
     {
@@ -75,7 +75,7 @@
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
       "ip": "207.90.244.28",
-      "last_seen": "2026-12-13 12:41:50",
+      "last_seen": "2026-12-19 13:36:38",
       "category": "sshclient"
     },
     {
@@ -95,15 +95,15 @@
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
-      "ip": "38.108.12.16",
-      "last_seen": "2026-12-15 08:59:20",
+      "ip": "38.108.12.103",
+      "last_seen": "2026-12-19 22:32:48",
       "category": "sshclient"
     },
     {
       "asn": "174",
       "as_name": "COGENT-174 - Cogent Communicat",
-      "ip": "38.108.12.180",
-      "last_seen": "2026-12-15 14:02:46",
+      "ip": "38.108.12.16",
+      "last_seen": "2026-12-15 08:59:20",
       "category": "sshclient"
     }
   ]
