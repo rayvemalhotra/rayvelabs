@@ -1,6 +1,6 @@
 {
-  "total_cves_scored": 430779,
-  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-19T12:00:20Z",
+  "total_cves_scored": 431160,
+  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-20T12:00:21Z",
   "top": [
     {
       "cve": "CVE-2012-1823",
@@ -95,7 +95,7 @@
     {
       "cve": "CVE-2021-35464",
       "epss": 0.99999,
-      "percentile": 0.99995
+      "percentile": 0.99996
     },
     {
       "cve": "CVE-2021-40438",

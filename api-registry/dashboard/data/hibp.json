@@ -1,6 +1,6 @@
 {
-  "total_breaches": 1062,
-  "total_records_exposed": 18140930513,
+  "total_breaches": 1063,
+  "total_records_exposed": 18141978800,
   "recent": [
     {
       "name": "Fnatic",
@@ -17,6 +17,23 @@
         "Purchases",
         "Social media profiles",
         "Usernames"
+      ],
+      "verified": true
+    },
+    {
+      "name": "Nestle",
+      "title": "Nestl\u00e9",
+      "domain": "nestle.com",
+      "breach_date": "2026-12-07",
+      "added_date": "2026-12-20T07:18:08Z",
+      "pwn_count": 1048287,
+      "data_classes": [
+        "Email addresses",
+        "Employers",
+        "Geographic locations",
+        "Job titles",
+        "Names",
+        "Phone numbers"
       ],
       "verified": true
     },
@@ -113,19 +130,6 @@
       "data_classes": [
         "Email addresses",
         "Passwords"
-      ],
-      "verified": true
-    },
-    {
-      "name": "ARTE",
-      "title": "ARTE",
-      "domain": "arte.tv",
-      "breach_date": "2026-11-11",
-      "added_date": "2026-12-02T05:03:09Z",
-      "pwn_count": 576724,
-      "data_classes": [
-        "Email addresses",
-        "Names"
       ],
       "verified": true
     }
