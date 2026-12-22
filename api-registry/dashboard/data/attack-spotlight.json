@@ -1,21 +1,18 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1621",
-    "name": "Multi-Factor Authentication Request Generation",
-    "description": "Adversaries may attempt to bypass multi-factor authentication (MFA) mechanisms and gain access to accounts by generating MFA requests sent to users.",
+    "id": "T1554",
+    "name": "Compromise Host Software Binary",
+    "description": "Adversaries may modify host software binaries to establish persistent access to systems. Software binaries/executables provide a wide range of system commands or services, programs, and libraries. Common software binaries are SSH clients, FTP clients, email clients, web browsers, and many other user or server applications.",
     "tactics": [
-      "credential-access"
+      "persistence"
     ],
     "platforms": [
-      "Windows",
+      "ESXi",
       "Linux",
       "macOS",
-      "IaaS",
-      "SaaS",
-      "Office Suite",
-      "Identity Provider"
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1621"
+    "url": "https://attack.mitre.org/techniques/T1554"
   }
 }
