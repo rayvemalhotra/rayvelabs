@@ -1,8 +1,26 @@
 {
-  "total": 1861,
-  "catalog_version": "2026.12.18",
-  "date_released": "2026-12-18T19:46:51.5617Z",
+  "total": 1863,
+  "catalog_version": "2026.12.22",
+  "date_released": "2026-12-22T17:44:22.387Z",
   "recent": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-152070",
       "vendor": "Acronis",
@@ -91,24 +109,6 @@
       "name": "Mitel MiCollab OS Command Injection Vulnerability",
       "date_added": "2026-12-18",
       "due_date": "2026-12-21",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-151754",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-154269",
-      "vendor": "Drupal",
-      "product": "Core",
-      "name": "Drupal Core Missing Authorization Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
       "ransomware": false
     }
   ]

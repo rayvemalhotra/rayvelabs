@@ -1,18 +1,15 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1554",
-    "name": "Compromise Host Software Binary",
-    "description": "Adversaries may modify host software binaries to establish persistent access to systems. Software binaries/executables provide a wide range of system commands or services, programs, and libraries. Common software binaries are SSH clients, FTP clients, email clients, web browsers, and many other user or server applications.",
+    "id": "T1679",
+    "name": "Selective Exclusion",
+    "description": "Adversaries may intentionally exclude certain files, folders, directories, file types, or system components from encryption or tampering during a ransomware or malicious payload execution. Some file extensions that adversaries may avoid encrypting include `.dll`, `.exe`, and `.lnk`.(Citation: Palo Alto Unit 42 Medusa Group Medusa Ransomware January 2024)  ",
     "tactics": [
-      "persistence"
+      "stealth"
     ],
     "platforms": [
-      "ESXi",
-      "Linux",
-      "macOS",
       "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1554"
+    "url": "https://attack.mitre.org/techniques/T1679"
   }
 }
