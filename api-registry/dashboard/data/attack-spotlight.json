@@ -1,15 +1,18 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1679",
-    "name": "Selective Exclusion",
-    "description": "Adversaries may intentionally exclude certain files, folders, directories, file types, or system components from encryption or tampering during a ransomware or malicious payload execution. Some file extensions that adversaries may avoid encrypting include `.dll`, `.exe`, and `.lnk`.(Citation: Palo Alto Unit 42 Medusa Group Medusa Ransomware January 2024)  ",
+    "id": "T1212",
+    "name": "Exploitation for Credential Access",
+    "description": "Adversaries may exploit software vulnerabilities in an attempt to collect credentials. Exploitation of a software vulnerability occurs when an adversary takes advantage of a programming error in a program, service, or within the operating system software or kernel itself to execute adversary-controlled code.\u00a0",
     "tactics": [
-      "stealth"
+      "credential-access"
     ],
     "platforms": [
-      "Windows"
+      "Linux",
+      "Windows",
+      "macOS",
+      "Identity Provider"
     ],
-    "url": "https://attack.mitre.org/techniques/T1679"
+    "url": "https://attack.mitre.org/techniques/T1212"
   }
 }

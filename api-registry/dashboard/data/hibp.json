@@ -1,7 +1,24 @@
 {
-  "total_breaches": 1063,
-  "total_records_exposed": 18141978800,
+  "total_breaches": 1064,
+  "total_records_exposed": 18146550003,
   "recent": [
+    {
+      "name": "StanleyBlackAndDecker",
+      "title": "Stanley Black & Decker",
+      "domain": "stanleyblackanddecker.com",
+      "breach_date": "2026-12-17",
+      "added_date": "2026-12-23T18:38:13Z",
+      "pwn_count": 4571203,
+      "data_classes": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Support tickets",
+        "Warranty claims"
+      ],
+      "verified": true
+    },
     {
       "name": "Fnatic",
       "title": "Fnatic",
@@ -117,19 +134,6 @@
         "Genders",
         "Names",
         "Phone numbers"
-      ],
-      "verified": true
-    },
-    {
-      "name": "CastleRAT",
-      "title": "CastleRAT",
-      "domain": "",
-      "breach_date": "2026-11-12",
-      "added_date": "2026-11-13T05:41:32Z",
-      "pwn_count": 430557,
-      "data_classes": [
-        "Email addresses",
-        "Passwords"
       ],
       "verified": true
     }
