@@ -1,7 +1,27 @@
 {
-  "total_breaches": 1064,
-  "total_records_exposed": 18146550003,
+  "total_breaches": 1065,
+  "total_records_exposed": 18146634947,
   "recent": [
+    {
+      "name": "CCIJP",
+      "title": "CCIJP",
+      "domain": "ccijp.fr",
+      "breach_date": "2026-12-21",
+      "added_date": "2026-12-24T16:26:38Z",
+      "pwn_count": 84944,
+      "data_classes": [
+        "Dates of birth",
+        "Email addresses",
+        "Genders",
+        "Names",
+        "Nationalities",
+        "Phone numbers",
+        "Photos",
+        "Physical addresses",
+        "Places of birth"
+      ],
+      "verified": true
+    },
     {
       "name": "StanleyBlackAndDecker",
       "title": "Stanley Black & Decker",
@@ -117,23 +137,6 @@
         "Phone numbers",
         "Physical addresses",
         "Purchases"
-      ],
-      "verified": true
-    },
-    {
-      "name": "Careers360",
-      "title": "Careers360",
-      "domain": "careers360.com",
-      "breach_date": "2026-11-14",
-      "added_date": "2026-11-20T03:44:54Z",
-      "pwn_count": 3609421,
-      "data_classes": [
-        "Academic records",
-        "Castes",
-        "Email addresses",
-        "Genders",
-        "Names",
-        "Phone numbers"
       ],
       "verified": true
     }
