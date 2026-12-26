@@ -1,109 +1,109 @@
 {
   "top": [
     {
-      "ip": "79.124.59.78",
-      "attacks": 500,
+      "ip": "91.224.92.55",
+      "attacks": 221,
       "targets": 0,
-      "first_seen": "2025-08-16",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "194.195.208.213",
-      "attacks": 467,
+      "ip": "147.182.163.107",
+      "attacks": 9,
       "targets": 0,
-      "first_seen": "2025-02-05",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "79.124.62.134",
-      "attacks": 460,
+      "ip": "3.139.190.88",
+      "attacks": 3,
       "targets": 0,
-      "first_seen": "2024-05-10",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "79.124.62.230",
-      "attacks": 453,
+      "ip": "44.231.61.240",
+      "attacks": 3,
       "targets": 0,
-      "first_seen": "2024-11-25",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "79.124.62.126",
-      "attacks": 440,
+      "ip": "52.15.223.177",
+      "attacks": 3,
       "targets": 0,
-      "first_seen": "2024-05-09",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "45.148.10.230",
-      "attacks": 436,
+      "ip": "147.182.153.141",
+      "attacks": 2,
       "targets": 0,
-      "first_seen": "2026-04-13",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "195.182.16.183",
-      "attacks": 430,
+      "ip": "17.248.207.68",
+      "attacks": 2,
       "targets": 0,
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "46.151.178.14",
-      "attacks": 418,
+      "ip": "172.253.139.108",
+      "attacks": 2,
       "targets": 0,
-      "first_seen": "2026-10-18",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "193.47.62.28",
-      "attacks": 417,
+      "ip": "212.34.155.126",
+      "attacks": 2,
       "targets": 0,
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "45.198.224.125",
-      "attacks": 417,
+      "ip": "52.96.15.2",
+      "attacks": 2,
       "targets": 0,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "79.124.40.178",
-      "attacks": 416,
+      "ip": "1.162.200.15",
+      "attacks": 1,
       "targets": 0,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "85.217.140.44",
-      "attacks": 406,
+      "ip": "1.223.181.84",
+      "attacks": 1,
       "targets": 0,
-      "first_seen": "2026-03-04",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "85.217.140.54",
-      "attacks": 405,
+      "ip": "100.50.132.83",
+      "attacks": 1,
       "targets": 0,
-      "first_seen": "2026-07-07",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "85.217.140.16",
-      "attacks": 405,
+      "ip": "100.50.204.199",
+      "attacks": 1,
       "targets": 0,
-      "first_seen": "2025-12-09",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
-      "ip": "85.217.149.69",
-      "attacks": 403,
+      "ip": "101.108.68.242",
+      "attacks": 1,
       "targets": 0,
-      "first_seen": "2026-03-04",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     }
   ]
 }

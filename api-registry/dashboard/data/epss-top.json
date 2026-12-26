@@ -1,11 +1,11 @@
 {
-  "total_cves_scored": 434025,
-  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-24T12:00:20Z",
+  "total_cves_scored": 434330,
+  "model_metadata": "model_version:v2026.06.15,score_date:2026-12-25T12:00:20Z",
   "top": [
     {
       "cve": "CVE-2012-1823",
       "epss": 0.99999,
-      "percentile": 0.9999
+      "percentile": 0.99992
     },
     {
       "cve": "CVE-2014-0160",
@@ -120,7 +120,7 @@
     {
       "cve": "CVE-2022-29464",
       "epss": 0.99999,
-      "percentile": 0.99992
+      "percentile": 0.99991
     },
     {
       "cve": "CVE-2022-41082",
