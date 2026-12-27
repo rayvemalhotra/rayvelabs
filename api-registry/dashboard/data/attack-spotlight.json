@@ -1,18 +1,19 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1210",
-    "name": "Exploitation of Remote Services",
-    "description": "Adversaries may exploit remote services to gain unauthorized access to internal systems once inside of a network. Exploitation of a software vulnerability occurs when an adversary takes advantage of a programming error in a program, service, or within the operating system software or kernel itself to execute adversary-controlled code.\u00a0A common goal for post-compromise exploitation of remote services is for lateral movement to enable access to a remote system.",
+    "id": "T1534",
+    "name": "Internal Spearphishing",
+    "description": "After they already have access to accounts or systems within the environment, adversaries may use internal spearphishing to gain access to additional information or compromise other users within the same organization. Internal spearphishing is multi-staged campaign where a legitimate account is initially compromised either by controlling the user's device or by compromising the account credentials of the user. Adversaries may then attempt to take advantage of the trusted internal account to increase the likelihood of tricking more victims into falling for phish attempts, often incorporating [Impersonation](https://attack.mitre.org/techniques/T1684/001).(Citation: Trend Micro - Int SP)",
     "tactics": [
       "lateral-movement"
     ],
     "platforms": [
       "Linux",
-      "Windows",
       "macOS",
-      "ESXi"
+      "Office Suite",
+      "SaaS",
+      "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1210"
+    "url": "https://attack.mitre.org/techniques/T1534"
   }
 }
