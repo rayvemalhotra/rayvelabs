@@ -1,7 +1,41 @@
 {
-  "total_breaches": 1065,
-  "total_records_exposed": 18146634947,
+  "total_breaches": 1067,
+  "total_records_exposed": 18147019921,
   "recent": [
+    {
+      "name": "LeakedCx",
+      "title": "Leaked.cx",
+      "domain": "leaked.cx",
+      "breach_date": "2026-12-27",
+      "added_date": "2026-12-28T14:36:58Z",
+      "pwn_count": 327296,
+      "data_classes": [
+        "Email addresses",
+        "Geographic locations",
+        "Passwords",
+        "Private messages",
+        "Usernames"
+      ],
+      "verified": true
+    },
+    {
+      "name": "MR",
+      "title": "Mouvement R\u00e9formateur",
+      "domain": "mr.be",
+      "breach_date": "2026-12-25",
+      "added_date": "2026-12-28T12:28:49Z",
+      "pwn_count": 57678,
+      "data_classes": [
+        "Bank account numbers",
+        "Dates of birth",
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Physical addresses",
+        "Political views"
+      ],
+      "verified": true
+    },
     {
       "name": "CCIJP",
       "title": "CCIJP",
@@ -101,42 +135,6 @@
         "Passwords",
         "Private messages",
         "Usernames"
-      ],
-      "verified": true
-    },
-    {
-      "name": "LifeStance",
-      "title": "LifeStance",
-      "domain": "lifestance.com",
-      "breach_date": "2026-12-01",
-      "added_date": "2026-12-02T20:04:17Z",
-      "pwn_count": 1683676,
-      "data_classes": [
-        "Appointments",
-        "Customer feedback",
-        "Email addresses",
-        "Health insurance information",
-        "Names",
-        "Personal health data",
-        "Phone numbers",
-        "Support tickets",
-        "Survey results"
-      ],
-      "verified": true
-    },
-    {
-      "name": "Decathlon",
-      "title": "Decathlon",
-      "domain": "decathlon.fr",
-      "breach_date": "2026-11-22",
-      "added_date": "2026-11-29T23:50:14Z",
-      "pwn_count": 137535,
-      "data_classes": [
-        "Email addresses",
-        "Names",
-        "Phone numbers",
-        "Physical addresses",
-        "Purchases"
       ],
       "verified": true
     }

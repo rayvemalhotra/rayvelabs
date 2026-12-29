@@ -1,21 +1,15 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1199",
-    "name": "Trusted Relationship",
-    "description": "Adversaries may breach or otherwise leverage organizations who have access to intended victims. Access through trusted third party relationship abuses an existing connection that may not be protected or receives less scrutiny than standard mechanisms of gaining access to a network.",
+    "id": "T1593",
+    "name": "Search Open Websites/Domains",
+    "description": "Adversaries may search freely available websites and/or domains for information about victims that can be used during targeting. Information about victims may be available in various online sites, such as social media, news sites, or those hosting information about business operations such as hiring or requested/rewarded contracts.(Citation: Cyware Social Media)(Citation: SecurityTrails Google Hacking)(Citation: ExploitDB GoogleHacking)",
     "tactics": [
-      "initial-access"
+      "reconnaissance"
     ],
     "platforms": [
-      "IaaS",
-      "Identity Provider",
-      "Linux",
-      "macOS",
-      "Office Suite",
-      "SaaS",
-      "Windows"
+      "PRE"
     ],
-    "url": "https://attack.mitre.org/techniques/T1199"
+    "url": "https://attack.mitre.org/techniques/T1593"
   }
 }
