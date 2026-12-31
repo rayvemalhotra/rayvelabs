@@ -1,8 +1,80 @@
 {
-  "total": 1874,
-  "catalog_version": "2026.12.29",
-  "date_released": "2026-12-29T17:48:43.0698Z",
+  "total": 1882,
+  "catalog_version": "2026.12.30",
+  "date_released": "2026-12-30T15:51:05.4745Z",
   "recent": [
+    {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-161211",
       "vendor": "Validator",
@@ -37,78 +109,6 @@
       "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
       "date_added": "2026-12-29",
       "due_date": "2027-01-01",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-152654",
-      "vendor": "SonicWall",
-      "product": "SMA1000 Appliances",
-      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-139968",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type Code Injection Vulnerability",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-155261",
-      "vendor": "Rocket Software",
-      "product": "Rocket Terminal Emulator",
-      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "date_added": "2026-12-28",
-      "due_date": "2026-12-31",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-156442",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-156441",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-125615",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-144980",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-138442",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25",
       "ransomware": false
     }
   ]

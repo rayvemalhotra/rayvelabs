@@ -1,3 +1,32 @@
 {
-  "top": []
+  "top": [
+    {
+      "ip": "134.209.43.25",
+      "attacks": 1,
+      "targets": 0,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "ip": "208.53.50.22",
+      "attacks": 1,
+      "targets": 0,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "ip": "34.130.208.131",
+      "attacks": 1,
+      "targets": 0,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "ip": "54.149.154.160",
+      "attacks": 1,
+      "targets": 0,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    }
+  ]
 }
