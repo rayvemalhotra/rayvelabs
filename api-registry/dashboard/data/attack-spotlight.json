@@ -1,22 +1,19 @@
 {
   "total_techniques": 227,
   "technique": {
-    "id": "T1048",
-    "name": "Exfiltration Over Alternative Protocol",
-    "description": "Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel. The data may also be sent to an alternate network location from the main command and control server.  ",
+    "id": "T1687",
+    "name": "Exploitation for Defense Impairment",
+    "description": "Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity. \n \nAdversaries may exploit a system or application vulnerability to directly interfere with defensive mechanisms. Exploitation occurs when an adversary takes advantage of a programming error in software, services, or the operating system to execute adversary-controlled code, often with the goal of weakening or disabling protections. ",
     "tactics": [
-      "exfiltration"
+      "defense-impairment"
     ],
     "platforms": [
-      "ESXi",
       "IaaS",
       "Linux",
       "macOS",
-      "Network Devices",
-      "Office Suite",
       "SaaS",
       "Windows"
     ],
-    "url": "https://attack.mitre.org/techniques/T1048"
+    "url": "https://attack.mitre.org/techniques/T1687"
   }
 }

@@ -1,8 +1,17 @@
 {
-  "total": 1882,
-  "catalog_version": "2026.12.30",
-  "date_released": "2026-12-30T15:51:05.4745Z",
+  "total": 1883,
+  "catalog_version": "2026.12.31",
+  "date_released": "2026-12-31T16:00:17.7836Z",
   "recent": [
+    {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-107105",
       "vendor": "Trellix",
@@ -98,15 +107,6 @@
       "vendor": "GLPI Project / Teclib",
       "product": "GLPI",
       "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-      "date_added": "2026-12-29",
-      "due_date": "2027-01-01",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-149358",
-      "vendor": "CAREL",
-      "product": "boss Supervisors",
-      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
       "date_added": "2026-12-29",
       "due_date": "2027-01-01",
       "ransomware": false
