@@ -1,58 +1,60 @@
 {
-  "started_at": "2027-01-01T06:10:55Z",
-  "finished_at": "2027-01-01T06:11:01Z",
+  "started_at": "2027-01-02T13:00:16Z",
+  "finished_at": "2027-01-02T13:00:23Z",
   "feeds": {
     "kev": {
       "ok": true,
-      "elapsed_ms": 442
+      "elapsed_ms": 222
     },
     "epss-top": {
       "ok": true,
-      "elapsed_ms": 1301
+      "elapsed_ms": 1437
     },
     "attack-spotlight": {
       "ok": true,
-      "elapsed_ms": 445
+      "elapsed_ms": 607
     },
     "urlhaus": {
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone",
-      "elapsed_ms": 246
+      "elapsed_ms": 135
     },
     "threatfox": {
       "ok": false,
       "error": "HTTPError: HTTP Error 410: Gone",
-      "elapsed_ms": 287
+      "elapsed_ms": 197
     },
     "feodo": {
       "ok": true,
-      "elapsed_ms": 205
+      "elapsed_ms": 132
     },
     "tor": {
-      "ok": true,
-      "elapsed_ms": 708
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "elapsed_ms": 1594
     },
     "dshield": {
-      "ok": true,
-      "elapsed_ms": 250
+      "ok": false,
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "elapsed_ms": 1720
     },
     "dataplane-ssh": {
       "ok": true,
-      "elapsed_ms": 630
+      "elapsed_ms": 478
     },
     "spamhaus-drop": {
       "ok": true,
-      "elapsed_ms": 90
+      "elapsed_ms": 70
     },
     "hibp": {
       "ok": true,
-      "elapsed_ms": 480
+      "elapsed_ms": 504
     },
     "sslbl": {
       "ok": true,
-      "elapsed_ms": 432
+      "elapsed_ms": 176
     }
   },
   "feed_count": 12,
-  "ok_count": 10
+  "ok_count": 8
 }
